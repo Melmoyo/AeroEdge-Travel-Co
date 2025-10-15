@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AeroEdge Travel Co</title>
+    <link rel="icon" type="" />
+    <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/603158e773.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="logo">AeroEdge Travel Co</div>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="#about">About</a>
+          <a href="#packages">Packages</a>
+          <a href="#why-us">Why AeroEdge</a>
+         
+        </nav>
+        <div class="hamburger-menu">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+          </div>
+        <a href="#book" class="cta-btn" id="nav-cta">Book Now</a>
+      </div>
+    </div>
+    </header>
+    <section class="hero" id="hero">
+      <div class="hero-container section-container">
+        <div class="headline">
+          <h1>Travel Beyond Ordinary</h1>
+        </div>
+        <p>
+          Exclusive destinations, personalized journeys, unforgettable moments.
+        </p>
+        <a href="#destinations" class="cta-btn">Plan Your Trip</a>
+      </div>
+    </section>
+
+    <section class=" about" id="about">
+
+        <div class="about-container section-container">
+    <div class="content">
+        <h2>About AeroEdge Travel Co</h2>
+        AeroEdge Travel Co. curates world-class travel experiences.
+From hidden beaches to iconic landmarks, we design journeys 
+that awaken your sense of adventure.
+
+    </div>
+    <div class="image">
+        <img src="images/travel-image.jpg" alt="Travel Image">
+    </div>
+</section>
+<section class="popular-packages packages" id="packages">
+    <div class="packages-container">
+        <h2>Popular Packages</h2>
+        <div class="package-list">
+            <div class="package-item">
+                <img src="images/Europe.jpg" alt="Europe Discovery Tour">
+                <h3>Europe Discovery Tour</h3>
+                <p>Experience the romance of Paris with our exclusive 5-day package.</p>
+                <a href="#book" class="cta-btn">Book Now</a>
+            </div>
+            <div class="package-item">
+                <img src="images/Maldives.jpg" alt="Maldives Escape">
+                <h3>Maldives Escape</h3>
+                <p>Discover the magic of Bali with our 7-day adventure package.</p>
+                <a href="#book" class="cta-btn">Book Now</a>
+            </div>
+            <div class="package-item">
+                <img src="images/African-safari.jpg" alt="African Safari Adventure">
+                <h3>African Safari Adventure</h3>
+                <p>Immerse yourself in the rich culture of Kyoto with our 6-day tour.</p>
+                <a href="#book" class="cta-btn">Book Now</a>
+            </div>
+            <div class="package-item">
+                <img src="images/Ciy-ty-retreat.jpg" alt="City Luxury Retreats">
+                <h3>City Luxury Retreats</h3>
+                <p>Immerse yourself in the rich culture of Kyoto with our 6-day tour.</p>
+                <a href="#book" class="cta-btn">Book Now</a>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="why-us" id="why-us">
+    <div class="why-us-container section-container">
+        <h2>Why Choose AeroEdge Travel Co</h2>
+        <div class="features">
+            <div class="feature-item">
+              <span><i class="fa-solid fa-list-check fa-5x"></i></span>
+                <h3>Tailor-made itineraries</h3>
+                
+            </div>
+            <div class="feature-item">
+              <span><i class="fa-solid fa-headphones fa-5x"></i></span>
+                <h3>24/7 concierge support</h3>
+                
+            </div>
+            <div class="feature-item">
+              <span><i class="fa-solid fa-globe fa-5x"></i></span>
+                <h3>Trusted global network</h3>
+                
+            </div>
+        </div>
+    </div>
+    <section class="cta" id="cta">
+      <div class="cta-container section-container">
+        <h2>Let’s craft your next getaway.
+</h2>
+       
+        <a href="#book" class="cta-btn">Start Planning</a>
+    </div>
+      </section>
+ 
+<footer class="footer" >
+  <div class="footer-container">
+    <p>© 2025 AeroEdge Travel Co. | Wander without limits.
+</p>
+  </div>
+</footer>
+<script>
+  const hamburger=document.querySelector('.hamburger-menu');
+  const navLinks=document.querySelector('nav');
+  const cta= document.querySelector('#nav-cta');
+  hamburger.addEventListener('click',()=>{
+    navLinks.classList.toggle('active');
+    cta.classList.toggle('active');
+  });
+
+  </script>
+  </body>
+</html>
